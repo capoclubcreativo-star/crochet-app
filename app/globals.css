@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Mono:wght@300;400;500&display=swap');
+:root {
+  --bg: #f5f0e8; --surface: #fdfaf4; --dark: #2c2416;
+  --accent: #8b6914; --accent2: #c4622d; --accent3: #2d6e3e;
+  --muted: #a89880; --border: #d4c4a8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: var(--bg); color: var(--dark); font-family: 'DM Mono', monospace; -webkit-font-smoothing: antialiased; }
+button { font-family: 'DM Mono', monospace; cursor: pointer; }
+input, select { font-family: 'DM Mono', monospace; }
